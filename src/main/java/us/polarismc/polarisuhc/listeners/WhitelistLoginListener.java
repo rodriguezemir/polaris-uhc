@@ -13,7 +13,7 @@ public class WhitelistLoginListener implements Listener {
     private final WhitelistManager whitelistManager;
 
     public WhitelistLoginListener(Main plugin) {
-        this.whitelistManager = new WhitelistManager(plugin);
+        this.whitelistManager = plugin.whitelist;
         Bukkit.getPluginManager().registerEvents(this, plugin);
     }
 

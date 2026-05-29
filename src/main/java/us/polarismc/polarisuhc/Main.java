@@ -5,6 +5,7 @@ import org.bukkit.plugin.java.JavaPlugin;
 import us.polarismc.polarisuhc.managers.arena.ArenaManager;
 import us.polarismc.polarisuhc.managers.channel.ChannelManager;
 import us.polarismc.polarisuhc.managers.game.GameFlowManager;
+import us.polarismc.polarisuhc.managers.game.WhitelistManager;
 import us.polarismc.polarisuhc.managers.game.timer.GameTimer;
 import us.polarismc.polarisuhc.managers.hub.HubManager;
 import us.polarismc.polarisuhc.managers.info.InfoManager;
@@ -32,6 +33,7 @@ public class Main extends JavaPlugin {
     public ArenaManager arena;
     public HubManager hub;
     public StatisticsManager statistics;
+    public WhitelistManager whitelist;
 
     @Override
     public void onEnable() {
@@ -40,6 +42,7 @@ public class Main extends JavaPlugin {
         start = new StartThings(this);
         statistics = new StatisticsManager(this);
         arena = new ArenaManager(this);
+        whitelist = new WhitelistManager(this);
     }
 
     @Override
